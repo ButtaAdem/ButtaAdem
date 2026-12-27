@@ -47,7 +47,7 @@ const butta = {
   </tr>
 </table>
 
-All three are free and open source, under the MIT license.
+All three are free and their code is open source under the MIT license.
 
 <div align="center">
 
